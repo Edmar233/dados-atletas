@@ -57,6 +57,7 @@ class Atleta {
 }
 
 const atleta = new Atleta ("Edmar Fonsêca", 30, 80, 1.70, [10,9.34,8.42,10,7.88]);
+
 console.log(`Nome: ${atleta.obtemNomeAtleta()}`)
 console.log(`Idade: ${atleta.obtemIdadeAtleta()}`)
 console.log(`Peso: ${atleta.obtemPesoAtleta()}`)
